@@ -4,7 +4,7 @@ import pandas as pd
 # Paths
 DATA_PATH = "data/credit_dataset2.csv"  # TODO student to modify the dataset path
 MODEL_DIR = "model"
-VIZ_DIR = "visualizations"
+VIZ_DIR = "visualizations/model2"
 MODEL_PATH = os.path.join(MODEL_DIR, "xgb_credit_model2.pkl")
 RANDOM_STATE = 42
 

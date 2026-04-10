@@ -1,0 +1,11 @@
+Age,Sex,Job,Housing,"Saving Acct","Checking Acct","Credit Amount",Duration,Purpose,Label,Probability
+65,female,1,free,moderate,19,1405068,8,vacation/others,Bad,0.2006661593914032
+56,female,3,rent,moderate,24,4589191,47,radio/TV,Good,0.9125929474830627
+20,male,0,free,rich,29,5835642,17,furniture/equipment,Good,0.8813563585281372
+21,male,0,rent,"quite rich",24,7924132,23,vacation/others,Good,0.7003033757209778
+55,female,2,free,"quite rich",23,7840408,47,education,Good,0.9030759930610657
+27,male,3,free,little,8,2013894,39,repairs,Good,0.8013478517532349
+33,female,3,own,little,10,6049706,13,furniture/equipment,Good,0.8104093670845032
+50,male,0,rent,"quite rich",17,6958839,39,vacation/others,Good,0.757160484790802
+27,female,3,rent,rich,15,2319540,43,business,Good,0.5705379247665405
+45,male,1,rent,"quite rich",8,7679375,24,furniture/equipment,Good,0.8920555710792542
